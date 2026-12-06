@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Radiant eclipse crescent ring -->
+    <path
+        android:fillColor="#FF5CE6FF"
+        android:pathData="M58,28 A25,25 0 1,0 79,66 A20,20 0 1,1 58,28 Z" />
+    <!-- Flowing crimson-gold astral scarf ribbon -->
+    <path
+        android:fillColor="#FFFF5A5F"
+        android:pathData="M24,57 C34,47 46,49 56,52 C47,57 38,61 24,63 Z" />
+    <!-- Luminous celestial lynx / runner silhouette -->
+    <path
+        android:fillColor="#FFFFFBF0"
+        android:pathData="M56,43 L62,33 L65,42 L72,38 L70,46 L81,51 L73,57 L68,67 L62,67 L65,58 L54,59 L45,69 L39,67 L46,57 L36,54 L47,48 Z" />
+    <!-- Bright prism star spark -->
+    <path
+        android:fillColor="#FFFFD54F"
+        android:pathData="M78,34 L80,39 L85,41 L80,43 L78,48 L76,43 L71,41 L76,39 Z" />
+</vector>

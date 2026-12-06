@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Vesper Drift</string>
+    <string name="tagline">LUMINOUS ENDLESS SHAPESHIFTER</string>
+    <string name="subtitle_hint">SHIFT IN STRIDE TO CARRY MOMENTUM ACROSS THE MERIDIAN</string>
+    <string name="action_play">PLAY</string>
+    <string name="action_resume">RESUME</string>
+    <string name="action_restart">RUN AGAIN</string>
+    <string name="action_title">TITLE</string>
+    <string name="action_aspects">ASPECTS</string>
+    <string name="action_mastery">MASTERY</string>
+    <string name="action_comfort">COMFORT &amp; AUDIO</string>
+    <string name="action_pause">Pause</string>
+    <string name="form_strider">STRIDER</string>
+    <string name="form_zephyr">ZEPHYR</string>
+    <string name="form_bastion">BASTION</string>
+    <string name="action_leap">LEAP</string>
+    <string name="exit_dialog_title">DO YOU WANT TO EXIT?</string>
+    <string name="exit_dialog_message">Your progress, Astral Shards, and daily missions are saved automatically.</string>
+    <string name="action_exit_stay">STAY</string>
+    <string name="action_exit_confirm">EXIT</string>
+</resources>
